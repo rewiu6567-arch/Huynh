@@ -1,0 +1,11 @@
+FreeformClone/
+├── .github/workflows/build.yml
+├── .gitignore
+├── README.md
+├── settings.gradle.kts
+├── build.gradle.kts
+└── app/
+    ├── build.gradle.kts
+    └── src/main/
+        ├── AndroidManifest.xml
+        └── java/com/ffclone/MainActivity.kt
